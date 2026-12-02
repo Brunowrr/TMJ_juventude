@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Orientação Vocacional | TMJ Juventude</title>
+  <meta name="description" content="Encontre pistas do seu caminho profissional com um exercício de interesses da TMJ Juventude.">
+  <meta name="theme-color" content="#1a0633">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Great+Vibes&family=Nunito:wght@400;600;700;800;900&family=Yellowtail&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="orientacao">
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <header class="topbar">
+    <a class="nav-brand" href="index.html"><svg class="crown" viewBox="0 0 32 32" aria-hidden="true"><path fill="#f6d56a" d="M4 22 L8 8 L13 16 L16 4 L19 16 L24 8 L28 22 Z"/><rect x="5" y="22" width="22" height="4" rx="1" fill="#f6d56a"/></svg><span>TMJ<small>Juventude</small></span></a>
+    <input class="nav-check" type="checkbox" id="nav-check">
+    <label class="nav-toggle" for="nav-check"><span class="bars" aria-hidden="true"></span><span class="sr-only">Abrir menu</span></label>
+    <nav class="menu" id="menu-principal" aria-label="Principal">
+      <ul class="menu-list">
+        <li><a data-nav="home" href="index.html">Início</a></li>
+        <li class="has-sub"><button class="sub-toggle" type="button" aria-haspopup="true">Temas</button>
+          <ul class="submenu">
+            <li><a data-nav="cyberbullying" href="cyberbullying.html">Cyberbullying</a></li>
+            <li><a data-nav="saude-mental" href="saude-mental.html">Saúde Mental</a></li>
+            <li><a data-nav="identidade" href="identidade.html">Identidade e Autoconhecimento</a></li>
+            <li><a data-nav="orientacao" href="orientacao.html">Orientação Vocacional</a></li>
+            <li><a data-nav="violencia" href="violencia.html">Violência e Segurança</a></li>
+            <li><a data-nav="saude" href="saude.html">Saúde</a></li>
+          </ul>
+        </li>
+        <li><a data-nav="destaques" href="destaques.html">Destaques</a></li>
+        <li><a data-nav="valores" href="valores.html">Valores</a></li>
+        <li><a data-nav="sobre" href="sobre.html">Sobre</a></li>
+        <li><a class="nav-cta" data-nav="ajuda" href="ajuda.html">Canais de Ajuda</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="conteudo">
+    <section class="page-hero">
+      <div class="wrap">
+        <nav class="crumb" aria-label="Você está em"><a href="index.html">Início</a><span aria-hidden="true">/</span><span aria-current="page">Orientação Vocacional</span></nav>
+        <h1>Orientação Vocacional</h1>
+        <p class="lead">Encontre pistas do caminho profissional. O futuro se constrói experimentando, não adivinhando.</p>
+      </div>
+    </section>
+    <article class="wrap content prose">
+      <p>Vocação não chega pronta num teste de revista. Ela aparece no encontro de três coisas: o que você gosta de fazer, o que você já faz bem e o que você se importa em ver melhor no mundo. Nenhuma das três precisa estar definida aos 15 anos.</p>
+      <div class="grid-3">
+        <section class="card"><h3>Gosto</h3><p>O que faz o tempo passar sem você olhar o relógio?</p></section>
+        <section class="card"><h3>Jeito</h3><p>O que as pessoas já pedem a sua ajuda para resolver?</p></section>
+        <section class="card"><h3>Cuidado</h3><p>Qual problema, quando você vê, não consegue fingir que não viu?</p></section>
+      </div>
+      <h2 id="teste">Exercício de interesses</h2>
+      <p>São seis perguntas. No final, o site mostra uma trilha para explorar. Não é diagnóstico, não é destino e não substitui uma conversa na escola ou com alguém da sua confiança.</p>
+      <section id="quiz" class="quiz-card" aria-live="polite">
+        <p class="q-count" data-count></p>
+        <div class="progress" aria-hidden="true"><span data-bar></span></div>
+        <h2 class="q-title" data-q></h2>
+        <div class="q-options" data-opts></div>
+        <button class="btn-access" type="button" data-back hidden>Voltar</button>
+        <div class="q-result" data-result hidden tabindex="-1"></div>
+      </section>
+      <h2>Depois do resultado</h2>
+      <ul>
+        <li>Conte para um professor, orientador ou familiar o que apareceu e pergunte que matéria combina.</li>
+        <li>Experimente pequeno: um vídeo, um mutirão, um curso livre, uma visita a um profissional.</li>
+        <li>Dinheiro e emprego importam, e curiosidade também. Os dois podem caber no mesmo plano.</li>
+        <li>Se a pressão pelo futuro estiver tirando o sono, olhe a página de <a href="saude-mental.html">saúde mental</a>. Ansiedade não é falta de vocação.</li>
+      </ul>
+    </article>
+  </main>
+  <footer class="site-foot">
+    <div class="sos" aria-label="Contatos de emergência"><strong>Em crise ou perigo:</strong> <a href="tel:188">CVV 188</a> <a href="tel:192">SAMU 192</a> <a href="tel:190">PM 190</a> <a href="tel:100">Disque 100</a> <a href="tel:180">Central 180</a> <a href="ajuda.html">Todos os canais</a></div>
+    <div class="wrap foot-grid">
+      <div><p class="foot-brand">TMJ Juventude</p><p>Força que inspira, juventude que transforma.</p></div>
+      <div><p class="foot-title">Temas</p><ul><li><a href="cyberbullying.html">Cyberbullying</a></li><li><a href="saude-mental.html">Saúde Mental</a></li><li><a href="identidade.html">Identidade e Autoconhecimento</a></li><li><a href="orientacao.html">Orientação Vocacional</a></li><li><a href="violencia.html">Violência e Segurança</a></li><li><a href="saude.html">Saúde</a></li></ul></div>
+      <div><p class="foot-title">Navegação</p><ul><li><a href="destaques.html">Destaques</a></li><li><a href="valores.html">Nossos Valores</a></li><li><a href="sobre.html">Sobre a TMJ</a></li><li><a href="ajuda.html">Canais de Ajuda</a></li></ul></div>
+    </div>
+    <p class="legal">Conteúdo informativo para jovens. Não substitui atendimento de saúde, acompanhamento psicológico nem orientação jurídica. Em situação de risco, use os canais de emergência.</p>
+    <p class="copy">© <span id="ano">2026</span> TMJ Juventude</p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

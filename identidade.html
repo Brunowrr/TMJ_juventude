@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Identidade e Autoconhecimento | TMJ Juventude</title>
+  <meta name="description" content="Descubra quem você é e valorize sua história. Um exercício de retrato que fica só no seu navegador.">
+  <meta name="theme-color" content="#1a0633">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Great+Vibes&family=Nunito:wght@400;600;700;800;900&family=Yellowtail&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="identidade">
+  <a class="skip" href="#conteudo">Ir para o conteúdo</a>
+  <header class="topbar">
+    <a class="nav-brand" href="index.html"><svg class="crown" viewBox="0 0 32 32" aria-hidden="true"><path fill="#f6d56a" d="M4 22 L8 8 L13 16 L16 4 L19 16 L24 8 L28 22 Z"/><rect x="5" y="22" width="22" height="4" rx="1" fill="#f6d56a"/></svg><span>TMJ<small>Juventude</small></span></a>
+    <input class="nav-check" type="checkbox" id="nav-check">
+    <label class="nav-toggle" for="nav-check"><span class="bars" aria-hidden="true"></span><span class="sr-only">Abrir menu</span></label>
+    <nav class="menu" id="menu-principal" aria-label="Principal">
+      <ul class="menu-list">
+        <li><a data-nav="home" href="index.html">Início</a></li>
+        <li class="has-sub"><button class="sub-toggle" type="button" aria-haspopup="true">Temas</button>
+          <ul class="submenu">
+            <li><a data-nav="cyberbullying" href="cyberbullying.html">Cyberbullying</a></li>
+            <li><a data-nav="saude-mental" href="saude-mental.html">Saúde Mental</a></li>
+            <li><a data-nav="identidade" href="identidade.html">Identidade e Autoconhecimento</a></li>
+            <li><a data-nav="orientacao" href="orientacao.html">Orientação Vocacional</a></li>
+            <li><a data-nav="violencia" href="violencia.html">Violência e Segurança</a></li>
+            <li><a data-nav="saude" href="saude.html">Saúde</a></li>
+          </ul>
+        </li>
+        <li><a data-nav="destaques" href="destaques.html">Destaques</a></li>
+        <li><a data-nav="valores" href="valores.html">Valores</a></li>
+        <li><a data-nav="sobre" href="sobre.html">Sobre</a></li>
+        <li><a class="nav-cta" data-nav="ajuda" href="ajuda.html">Canais de Ajuda</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="conteudo">
+    <section class="page-hero">
+      <div class="wrap">
+        <nav class="crumb" aria-label="Você está em"><a href="index.html">Início</a><span aria-hidden="true">/</span><span aria-current="page">Identidade e Autoconhecimento</span></nav>
+        <h1>Identidade e Autoconhecimento</h1>
+        <p class="lead">Descubra quem você é e valorize sua história.</p>
+      </div>
+    </section>
+    <article class="wrap content prose">
+      <p>Identidade não é um rótulo que alguém cola em você no recreio. É o conjunto do que você gosta, do que você recusa, da sua história, do seu jeito de rir e das pessoas com quem você se sente em casa. Isso muda. Mudar também é seu.</p>
+      <div class="grid-3">
+        <section class="card"><h3>História</h3><p>Família, bairro, fé, origem e os capítulos difíceis fazem parte. Valorizar a história não é fingir que tudo foi fácil.</p></section>
+        <section class="card"><h3>Diferença</h3><p>Respeito às diferenças, diversidade e igualdade cabem no mesmo círculo. Pertencer não exige se apagar.</p></section>
+        <section class="card"><h3>Nome e corpo</h3><p>Seu nome, seu cabelo, sua voz e o tempo do seu corpo merecem cuidado. Zoação repetida sobre isso não é “opinião”.</p></section>
+      </div>
+      <h2>Três perguntas que ajudam</h2>
+      <ul>
+        <li>O que eu faço quando ninguém está cobrando nota?</li>
+        <li>Com quem eu consigo ficar em silêncio sem me encolher?</li>
+        <li>Qual regra dos outros eu estou seguindo só por medo?</li>
+      </ul>
+      <p>Se essas perguntas doerem porque existe rejeição, violência ou um segredo pesado, você não precisa resolver a identidade sozinho. A página de <a href="saude-mental.html">saúde mental</a> e os <a href="ajuda.html">canais de ajuda</a> estão abertos, inclusive o Disque 100.</p>
+
+      <h2>Monte o seu retrato</h2>
+      <p>Escreva com as suas palavras. O texto fica só neste aparelho, no navegador, e não é enviado para lugar nenhum.</p>
+      <form id="retrato-form" class="mirror">
+        <label class="field">Uma qualidade que eu reconheço em mim
+          <textarea name="qualidade" maxlength="280" placeholder="Ex.: eu escuto de verdade"></textarea>
+        </label>
+        <label class="field">Um pedaço da minha história que eu quero valorizar
+          <textarea name="historia" maxlength="280" placeholder="Ex.: a cidade de onde minha família veio"></textarea>
+        </label>
+        <label class="field">Um sonho que eu quero cuidar
+          <textarea name="sonho" maxlength="280" placeholder="Ex.: terminar os estudos e trabalhar com arte"></textarea>
+        </label>
+        <div class="actions">
+          <button class="btn-gold" type="submit">Ver meu retrato</button>
+          <button class="btn-access" id="retrato-limpar" type="button">Limpar</button>
+        </div>
+        <p class="form-msg note" role="status"></p>
+      </form>
+      <article id="retrato" class="portrait" hidden>
+        <p class="note">Meu retrato na TMJ Juventude</p>
+        <h3>Eu me reconheço assim</h3>
+        <p><strong>Qualidade:</strong> <span data-field="qualidade"></span></p>
+        <p><strong>História:</strong> <span data-field="historia"></span></p>
+        <p><strong>Sonho:</strong> <span data-field="sonho"></span></p>
+      </article>
+      <p>Se quiser ligar esse retrato a um caminho de estudo e trabalho, siga para a <a href="orientacao.html">orientação vocacional</a>.</p>
+    </article>
+  </main>
+  <footer class="site-foot">
+    <div class="sos" aria-label="Contatos de emergência"><strong>Em crise ou perigo:</strong> <a href="tel:188">CVV 188</a> <a href="tel:192">SAMU 192</a> <a href="tel:190">PM 190</a> <a href="tel:100">Disque 100</a> <a href="tel:180">Central 180</a> <a href="ajuda.html">Todos os canais</a></div>
+    <div class="wrap foot-grid">
+      <div><p class="foot-brand">TMJ Juventude</p><p>Força que inspira, juventude que transforma.</p></div>
+      <div><p class="foot-title">Temas</p><ul><li><a href="cyberbullying.html">Cyberbullying</a></li><li><a href="saude-mental.html">Saúde Mental</a></li><li><a href="identidade.html">Identidade e Autoconhecimento</a></li><li><a href="orientacao.html">Orientação Vocacional</a></li><li><a href="violencia.html">Violência e Segurança</a></li><li><a href="saude.html">Saúde</a></li></ul></div>
+      <div><p class="foot-title">Navegação</p><ul><li><a href="destaques.html">Destaques</a></li><li><a href="valores.html">Nossos Valores</a></li><li><a href="sobre.html">Sobre a TMJ</a></li><li><a href="ajuda.html">Canais de Ajuda</a></li></ul></div>
+    </div>
+    <p class="legal">Conteúdo informativo para jovens. Não substitui atendimento de saúde, acompanhamento psicológico nem orientação jurídica. Em situação de risco, use os canais de emergência.</p>
+    <p class="copy">© <span id="ano">2026</span> TMJ Juventude</p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

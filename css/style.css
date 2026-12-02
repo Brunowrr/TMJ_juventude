@@ -775,6 +775,34 @@ article[id] { scroll-margin-top: 88px; }
 
 .resource h3 { color: #ffe7a8; }
 
+.resource-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.resource-list .resource {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  text-decoration: none;
+  color: #fff8ee;
+}
+
+.resource-list .resource b {
+  color: #ffe14a;
+  font-family: "Cinzel", serif;
+  font-size: 22px;
+  line-height: 1.15;
+}
+
+.resource-list .resource span {
+  color: #f7f0ff;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
 .phones { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
 
 .phone, .btn-gold, .btn-ghost {
@@ -1525,15 +1553,24 @@ body.home {
   .m-topics a {
     display: flex;
     flex-direction: column;
+    align-items: center;
+    text-align: center;
     gap: 4px;
-    min-height: 92px;
-    padding: 14px 12px;
+    min-height: 128px;
+    padding: 14px 10px 12px;
     text-decoration: none;
     color: #fff;
     border-radius: 18px;
     border: 1px solid rgba(240, 193, 75, 0.55);
     background: linear-gradient(180deg, rgba(48, 14, 78, 0.95), rgba(16, 4, 30, 0.96));
   }
+  .m-ico { width: 40px; height: 40px; margin-bottom: 2px; filter: drop-shadow(0 0 8px currentColor); }
+  .m-ico.cyber { color: #c4b5fd; }
+  .m-ico.mind { color: #ff7ad9; }
+  .m-ico.id { color: #ffd56a; }
+  .m-ico.job { color: #e7eeff; }
+  .m-ico.safe { color: #3dff8a; }
+  .m-ico.health { color: #ff5ea8; }
   .m-topics strong { font-size: 15px; line-height: 1.2; }
   .m-topics span { color: #f3e6ff; font-size: 13px; font-weight: 700; }
   .m-help, .m-values {
@@ -1575,7 +1612,7 @@ body.home {
   .sos a:last-child { flex-basis: 100%; }
   .foot-grid { gap: 18px; padding-top: 18px; }
   .legal, .copy { padding-left: 16px; padding-right: 16px; }
-  .resource-grid, .quick-grid, .value-grid { grid-template-columns: 1fr; }
+  .resource-grid, .quick-grid, .value-grid, .resource-list { grid-template-columns: 1fr; }
   .hl b { font-size: 28px; }
   .quiz-options button, .q-options button { width: 100%; }
   .help-hero h1 { font-size: clamp(28px, 8vw, 40px); }

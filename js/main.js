@@ -103,6 +103,7 @@ function initMenu() {
   });
 
   document.querySelectorAll(".sub-toggle").forEach((button) => {
+    button.setAttribute("aria-expanded", "false");
     button.addEventListener("click", (event) => {
       event.stopPropagation();
       const item = button.closest(".has-sub");
